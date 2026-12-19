@@ -19,34 +19,38 @@ I am an Information Technology student focused on enterprise system administrati
 ## 📁 Repository Structure
 
 ```text
-```text
 ├── 01-Active-Directory/
-│   ├── Lab-01-Domain-Controller-Promotion/                                 # AD DS Installation, Domain Setup & RDP Auth Verification
-│   ├── Lab-02-Active-Directory-OUs-and-NTFS-Permissions/                    # OU Architecture & Granular NTFS Security
-│   ├── Lab-03-Network-Ports-Services-Firewall-Task-Scheduler/               # Network Services, Custom Firewall Rules & Automation
-│   ├── Lab-04-Active-Directory-Group-Policy-Objects-and-Security-Hardening/ # GPO Precedence, Password/Account Lockout Policies & RSOP Audit
-│   └── Lab-05-Active-Directory-Architecture-RBAC-and-Workstation-GPO/       # AD Architecture, Role-Based Access & Workstation Policy Design
+│   ├── Lab-01-Domain-Controller-Promotion/
+│   ├── Lab-02-Active-Directory-OUs-and-NTFS-Permissions/
+│   ├── Lab-03-Network-Ports-Services-Firewall-Task-Scheduler/
+│   ├── Lab-04-Active-Directory-Group-Policy-Objects-and-Security-Hardening/
+│   └── Lab-05-Active-Directory-Architecture-RBAC-and-Workstation-GPO/
 ├── 02-Linux-Administration/
-│   └── README.md
 ├── 03-Ethical-Hacking-and-Security/
-│   └── README.md
-├── 04-IT125-Windows-Administration/
-│   └── README.md
-└── README.md
+│   ├── Cisco-Ethical-Hacking/
+│   └── Lab-01-Metasploitable2-VSFTPD-Exploitation/
+└── 04-IT125-Windows-Administration/
 ```
+
 ## 🧪 Active Lab Index
 
 | Category | Lab Title | Core Concepts Covered | Lab Report |
 | :--- | :--- | :--- | :--- |
 | **Active Directory** | Lab 01: DC Promotion & Domain Setup | AD DS, DNS Server, RDP Authentication | [View Report](./01-Active-Directory/Lab-01-Domain-Controller-Promotion) |
-| **Active Directory** | Lab 02: OUs & Granular NTFS Permissions | OU Architecture, Access Control Lists (ACLs), PoLP | [View Report](./01-Active-Directory/Lab-02-Active-Directory-OUs-and-NTFS-Permissions) |
-| **Active Directory** | Lab 03: Ports, Services, Firewall & Task Scheduler |	netstat, Port 50000 Rules, Task Scheduler Automation | [View Report](./01-Active-Directory/Lab-03-Network-Ports-Services-Firewall-Task-Schedule) |
-| **Active Directory** | Lab 04: GPO & Domain Security Hardening | GPO Enforcement, Password & Account Lockout Policies, RSOP Audit | [View Report](./01-Active-Directory/Lab-04-Active-Directory-Group-Policy-Objects-and-Security-Hardening) |
-| **Active Directory** | Lab 05: AD Architecture, RBAC & Workstation GPO | OU Design, Security Groups, NTFS/SMB Permissions, Password Policy, Workstation GPO | [View Report](./01-Active-Directory/Lab-05-Active-Directory-Architecture-RBAC-and-Workstation-GPO) |
-| **Linux Admin** | *Upcoming Lab* | Systemd, File System Permissions, Shell Scripting | *In Progress* |
-| **Ethical Hacking** | *Upcoming Lab* | Network Scanning, Vulnerability Assessment | *In Progress* |
+| **Active Directory** | Lab 02: OUs & Granular NTFS Permissions | OU Architecture, ACLs, Principle of Least Privilege | [View Report](./01-Active-Directory/Lab-02-Active-Directory-OUs-and-NTFS-Permissions) |
+| **Active Directory** | Lab 03: Ports, Services, Firewall & Task Scheduler | Network services, firewall rules, scheduled automation | [View Report](./01-Active-Directory/Lab-03-Network-Ports-Services-Firewall-Task-Schedule) |
+| **Active Directory** | Lab 04: GPO & Domain Security Hardening | GPO enforcement, password and account lockout policies, RSOP | [View Report](./01-Active-Directory/Lab-04-Active-Directory-Group-Policy-Objects-and-Security-Hardening) |
+| **Active Directory** | Lab 05: AD Architecture, RBAC & Workstation GPO | OU design, security groups, NTFS/SMB permissions, workstation GPO | [View Report](./01-Active-Directory/Lab-05-Active-Directory-Architecture-RBAC-and-Workstation-GPO) |
+| **Ethical Hacking** | Lab 01: Metasploitable 2 FTP Assessment | Nmap enumeration, anonymous FTP checks, VSFTPD 2.3.4 backdoor validation, root impact verification | [View Report](./03-Ethical-Hacking-and-Security/Lab-01-Metasploitable2-VSFTPD-Exploitation/) |
+| **Linux Admin** | Upcoming Lab | Systemd, file permissions, shell scripting | In progress |
+
+---
+
+## 🔐 Responsible Use
+
+All offensive-security activities documented here are performed in isolated training environments or on systems for which explicit authorization has been granted. Findings are presented for educational and defensive purposes.
 
 # 👤 Author
 Bill Spencer Captain
 
-GitHub: @Spence-X
+GitHub: [@Spence-X](https://github.com/Spence-X)
